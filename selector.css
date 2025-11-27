@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 1.6em;
+}
+
+.info-text p {
+    font-size: italic;
+    font-weight: bold;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .info {
+        display: block;
+        text-align: center;
+    }
+}
+
+.info{
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.info-text {
+    margin-left: 40px;
+}
+
+    
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+
+.hobbies {
+    padding: 15px 20px;
+    border: 1.5px solid rgb(169, 169, 251);
+    background: rgb(169, 169, 251);
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+.hobbies li {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.work {
+    padding: 15px 20px;
+    border: 1.5px solid rgb(224, 180, 224);
+    background: rgb(224, 180, 224);
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+.courses {
+    padding: 15px 20px;
+    text-indent: 1.5%;
+    border: 1.5px solid rgb(242, 166, 179);
+    background: rgb(242, 166, 179);
+    border-radius: 25px;
+}
+
+.avatar{
+    width: 200px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 14px rgba(0, 0, 0, .25);
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color:rgb(101, 101, 177);
+    font-size: 1.5rem;
+}
+
+a:active {
+    color: blue;
+}
+
+a:visited {
+    color: rgb(12, 12, 72)
+}
+
+.btn {
+    font-size: 20px;
+    background: black;
+    padding: 15px 45px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn:hover {
+    opacity: .8;
+    color: rgb(121, 163, 199);
+}
+
+.table tr{
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.table {
+    width: 100%;
+}
+
+.table td:hover {
+    color: white;
+}
+
+.navbar {
+    font-size: 20px;
+    background: lightblue;
+    margin-bottom: 10px;
+    padding: 0 20px;
+    display: flex;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-right: 35px;
+}
+
+.navbar ul li:hover {
+    color: white;
+}
+
+.navbar ul li:last-child {
+    margin-right: 0;
+}
+
+.form h2 {
+    text-align: center;
+}
+
+.form-row {
+    margin-bottom: 10px;
+    display: flex;
+}
+
+
+.form-row .form-group {
+    /* display: inline-block; */
+    margin-right: 20px;
+    width: 50%;
+    /* width: calc(50% - 20px); */
+}
+
+.form-row .form-group:last-child {
+    margin-right: 0;
+}
+
+@media (max-width: 650px) {
+    .form-row {
+        display: block;
+    }
+
+    .form-row, .form-group {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
+
+.form-group label{
+    display: block;
+    font-size: 14px;
+    color: grey;
+}
+
+.form-group input,
+.form-group textarea  {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #ccc;
+    color:black;
+    padding: 15px 0 10px;
+    outline: none;
+    font-family: inherit;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
